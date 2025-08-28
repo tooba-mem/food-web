@@ -1,0 +1,223 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TastyBite — Food Website</title>
+  <meta name="description" content="A simple, responsive food website built with HTML and CSS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a class="logo" href="#">Tasty<span>Bite</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open Menu">
+      <label for="nav-toggle" class="hamburger" aria-hidden="true">&#9776;</label>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Fresh. Fast. Flavorful.</h1>
+        <p>Handcrafted meals made with fresh ingredients. Order now and treat yourself to something delicious.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn">Explore Menu</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <ul class="badges">
+          <li>🚚 Free Delivery (5km)</li>
+          <li>⏱ 30–40 min</li>
+          <li>⭐ 4.8/5</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <!-- Replace placeholder with your image -->
+        <img src="food.avif" alt="Delicious bowl of food" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="section-title">Popular Dishes</h2>
+      <p class="section-subtitle">Simple, tasty picks loved by everyone</p>
+
+      <div class="grid cards">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="grilled.jpg" alt="Grilled Chicken Salad" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Grilled Chicken Salad</h3>
+            <p class="card-text">Crisp greens, juicy chicken, tangy dressing.</p>
+            <div class="card-meta">
+              <span class="price">$9.99</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="pizza.jpeg" alt="Classic Margherita Pizza" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Margherita Pizza</h3>
+            <p class="card-text">Tomato, basil, mozzarella — the classic trio.</p>
+            <div class="card-meta">
+              <span class="price">$12.50</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="spicy.jpeg" alt="Spicy Ramen Bowl" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Spicy Ramen Bowl</h3>
+            <p class="card-text">Rich broth, springy noodles, chili kick.</p>
+            <div class="card-meta">
+              <span class="price">$10.90</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="Veggie Buddha Bowl.jpeg" alt="Veggie Buddha Bowl" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Veggie Buddha Bowl</h3>
+            <p class="card-text">Colorful veggies, grains, creamy dressing.</p>
+            <div class="card-meta">
+              <span class="price">$8.75</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Mini categories -->
+      <div class="pills">
+        <a href="#" class="pill active">All</a>
+        <a href="#" class="pill">Pizza</a>
+        <a href="#" class="pill">Burgers</a>
+        <a href="#" class="pill">Salads</a>
+        <a href="#" class="pill">Desserts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section section-alt">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title">What makes us special?</h2>
+        <ul class="features">
+          <li>🥗 Fresh ingredients sourced daily</li>
+          <li>👩‍🍳 Made-to-order with love</li>
+          <li>🍃 Eco-friendly packaging</li>
+          <li>💳 Cashless & contactless payments</li>
+        </ul>
+        <a href="#contact" class="btn">Order Inquiry</a>
+      </div>
+      <div class="about-image">
+        <img src="kitchen.jpg" alt="Restaurant kitchen" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <h2 class="section-title">What customers say</h2>
+      <div class="grid testimonials">
+        <figure class="testimonial">
+          <blockquote>“Best lunch spot! Fresh, fast, and always tasty.”</blockquote>
+          <figcaption>— Ayesha</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>“Love the spicy ramen. Perfect heat level.”</blockquote>
+          <figcaption>— Bilal</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>“Super clean design and great flavors.”</blockquote>
+          <figcaption>— Hina</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-wrap">
+      <h3>Ready to taste something amazing?</h3>
+      <a href="#menu" class="btn btn-light">See Menu</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">Contact us</h2>
+        <p class="section-subtitle">We’d love to hear from you</p>
+        <ul class="contact-list">
+          <li>📍 Gulshan-e-Iqbal, Karachi</li>
+          <li>📞 +92 300 1234567</li>
+          <li>✉️ hello@tastybite.example</li>
+        </ul>
+      </div>
+      <form class="contact-form" aria-label="Contact form">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#">Tasty<span>Bite</span></a>
+        <p class="muted">© <span id="year"></span> TastyBite. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Purely cosmetic: set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
